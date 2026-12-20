@@ -1,1 +1,1 @@
-3e87a84c28d118c9eb2b4141ef1aa2512a1ba5627da132ee4ee11162e50f7847  mite-rebuilt-0.5.1.1.jar
+feae2af52ee61a34c042a9358564dc5c5e8f83bdf1b1e13fc34e79bf75b6a33a  mite-rebuilt-0.5.2.jar
